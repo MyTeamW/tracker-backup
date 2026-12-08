@@ -675,5 +675,8 @@
       "sortOrder": null
     }
   ],
-  "failures": []
+  "failures": [
+    "300583: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close",
+    "688589: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close"
+  ]
 }
