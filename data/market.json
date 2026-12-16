@@ -444,8 +444,8 @@
       "startDate": "2026-08-25",
       "startPrice": 12.21,
       "highPrice": 22.0,
-      "closePrice": 14.87,
-      "updatedAt": "2026-12-15",
+      "closePrice": 13.68,
+      "updatedAt": "2026-12-16",
       "deleted": false,
       "createdAt": "2026-05-28T00:42:34.378307+00:00",
       "sortOrder": 320.0
@@ -556,8 +556,8 @@
       "startDate": "2026-07-01",
       "startPrice": 39.03,
       "highPrice": 42.18,
-      "closePrice": 21.04,
-      "updatedAt": "2026-12-15",
+      "closePrice": 21.76,
+      "updatedAt": "2026-12-16",
       "deleted": false,
       "createdAt": "2026-05-08T02:25:38.187094+00:00",
       "sortOrder": 400.0
@@ -676,13 +676,12 @@
     }
   ],
   "failures": [
-    "002771: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close",
-    "688549: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close",
+    "002842: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close",
     "603031: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close",
     "300499: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close",
+    "600545: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close",
     "300456: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close",
     "600522: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close",
-    "002273: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close",
     "300095: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close",
     "002655: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close",
     "688403: Remote end closed connection without response; realtime fallback failed: Realtime close fallback is only used after market close",
